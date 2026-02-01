@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Housing help in Phoenix, Arizona. Rental assistance, eviction prevention, Section 8, and affordable housing programs.">
+    <title>Housing Help | Community Resource Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span>🏛️ Community Resource Hub</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rights.html">Know Your Rights</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="help.html">Get Help</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="rights.html">Know Your Rights</a>
+            <a href="resources.html">Resources</a>
+            <a href="library.html">Library Services</a>
+            <a href="help.html">Get Help</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="resources.html">Resources</a>
+                <span>/</span>
+                <span>Housing Help</span>
+            </div>
+            <h1>🏠 Housing Help</h1>
+            <p>Rental assistance, eviction prevention, and affordable housing resources in Phoenix and Maricopa County.
+            </p>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section">
+            <div class="container">
+                <!-- Urgent Help -->
+                <div class="alert alert-danger mb-8">
+                    <span class="alert-icon">🚨</span>
+                    <div>
+                        <strong>Facing eviction?</strong> Call <a href="tel:211">211</a> immediately for emergency
+                        assistance. You may qualify for legal help or rental assistance.
+                    </div>
+                </div>
+
+                <!-- Eviction Prevention -->
+                <h2 class="mb-6">Eviction Prevention</h2>
+
+                <div class="resource-list mb-8">
+                    <div class="resource-item">
+                        <h4>
+                            City of Phoenix Eviction Legal Services
+                            <span class="badge badge-primary">Free</span>
+                        </h4>
+                        <p>Provides Phoenix residents facing eviction with access to <strong>free legal
+                                representation</strong>, mediation, or post-eviction services.</p>
+                        <p class="meta"><strong>Eligibility:</strong> Phoenix resident, documented risk of eviction,
+                            household income ≤80% of Area Median Income.</p>
+                        <div class="links">
+                            <a href="https://www.phoenix.gov/humanservices" target="_blank" rel="noopener">🌐
+                                phoenix.gov/humanservices →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>211 Arizona</h4>
+                        <p>24/7 hotline connecting residents to emergency rental assistance and eviction prevention
+                            services across Arizona.</p>
+                        <div class="links">
+                            <a href="tel:211">📞 Call 211</a>
+                            <a href="https://www.211arizona.org" target="_blank" rel="noopener">🌐 211arizona.org →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>Family Promise of Greater Phoenix</h4>
+                        <p>Offers a Prevention Program providing <strong>one-time assistance</strong> to help prevent
+                            eviction and homelessness.</p>
+                        <div class="links">
+                            <a href="https://www.familypromiseaz.org" target="_blank" rel="noopener">🌐
+                                familypromiseaz.org →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rental Assistance -->
+                <h2 class="mb-6">Rental Assistance Programs</h2>
+
+                <div class="resource-list mb-8">
+                    <div class="resource-item">
+                        <h4>City of Phoenix Emergency Housing Assistance</h4>
+                        <p class="meta">📍 For Phoenix residents</p>
+                        <p>Covers rent and utility costs for residents in crisis situations. Access through Family
+                            Services Centers:</p>
+                        <ul style="margin-left: var(--space-6); margin-top: var(--space-2);">
+                            <li>John F. Long Family Services Center</li>
+                            <li>Sunnyslope Family Services Center</li>
+                            <li>Travis L. Williams Family Services Center</li>
+                        </ul>
+                        <div class="links mt-4">
+                            <a href="https://www.phoenix.gov/humanservices/programs" target="_blank" rel="noopener">🌐
+                                Find a center →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>Maricopa County HSRUA2 Program</h4>
+                        <p class="meta">📍 For residents OUTSIDE Phoenix, Mesa, and Glendale</p>
+                        <p>Assists households at risk of homelessness with up to <strong>one month of past-due
+                                rent</strong> and late fees.</p>
+                        <div class="links">
+                            <a href="https://www.maricopa.gov/5671/Community-Resilience" target="_blank"
+                                rel="noopener">🌐 maricopa.gov →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Affordable Housing -->
+                <h2 class="mb-6">Affordable Housing Programs</h2>
+
+                <div class="cards-grid mb-8">
+                    <div class="card">
+                        <h4>Section 8 Housing Choice Voucher</h4>
+                        <p>Federal program that helps low-income families pay for housing. You choose your own housing
+                            unit.</p>
+                        <div class="links mt-4">
+                            <a href="https://www.phoenix.gov/housing" target="_blank" rel="noopener">Learn more →</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>City of Phoenix Public Housing</h4>
+                        <p>Affordable rental units owned and managed by the City of Phoenix Housing Department.</p>
+                        <div class="links mt-4">
+                            <a href="https://www.phoenix.gov/housing" target="_blank" rel="noopener">Learn more →</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>Housing Authority of Maricopa County</h4>
+                        <p>Project Based Vouchers and other site-based rental assistance programs.</p>
+                        <div class="links mt-4">
+                            <a href="https://www.maricopahousing.org" target="_blank" rel="noopener">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Utility Assistance -->
+                <h2 class="mb-6">Utility Assistance</h2>
+
+                <div class="table-wrapper mb-8">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Program</th>
+                                <th>What It Covers</th>
+                                <th>How to Apply</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>LIHEAP</strong></td>
+                                <td>Low Income Home Energy Assistance</td>
+                                <td><a href="https://des.az.gov" target="_blank" rel="noopener">Arizona DES</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>LIHWAP</strong></td>
+                                <td>Low Income Household Water Assistance</td>
+                                <td><a href="https://des.az.gov" target="_blank" rel="noopener">Arizona DES</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>APS Assistance</strong></td>
+                                <td>Electric bill help for APS customers</td>
+                                <td><a href="https://aps.com/assistance" target="_blank" rel="noopener">aps.com</a></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Salvation Army</strong></td>
+                                <td>Utility and rent assistance</td>
+                                <td><a href="https://www.salvationarmyphoenix.org" target="_blank"
+                                        rel="noopener">Contact local office</a></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Know Your Rights -->
+                <h2 class="mb-6">Tenant Rights</h2>
+
+                <div class="alert alert-info mb-8">
+                    <span class="alert-icon">📋</span>
+                    <div>
+                        <strong>Know your rights!</strong> Under the Arizona Landlord and Tenant Act, landlords must
+                        follow specific procedures before evicting you. If you receive an eviction notice, you may have
+                        legal options.
+                        <br><br>
+                        <a href="https://www.azlawhelp.org" target="_blank" rel="noopener">Learn more at AZLawHelp.org
+                            →</a>
+                    </div>
+                </div>
+
+                <!-- Emergency -->
+                <a href="tel:211" class="hotline-card">
+                    <span class="hotline-icon">📞</span>
+                    <div class="hotline-info">
+                        <h3>211 Arizona</h3>
+                        <p>24/7 housing assistance and emergency resources</p>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>🏛️ Community Resource Hub</h3>
+                    <p>An NHS Individual Service Project providing free educational resources for the Arizona community.
+                    </p>
+                </div>
+                <div>
+                    <h4>Pages</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="help.html">Get Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="resources-legal.html">Legal Aid</a></li>
+                        <li><a href="resources-healthcare.html">Healthcare</a></li>
+                        <li><a href="resources-food.html">Food Assistance</a></li>
+                        <li><a href="resources-housing.html">Housing Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>External Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://aclu.org/know-your-rights" target="_blank" rel="noopener">ACLU</a></li>
+                        <li><a href="https://211arizona.org" target="_blank" rel="noopener">211 Arizona</a></li>
+                        <li><a href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener">Phoenix
+                                Library</a></li>
+                        <li><a href="https://azahcccs.gov" target="_blank" rel="noopener">AHCCCS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Community Resource Hub. An NHS Individual Service Project. Information is for educational
+                    purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>

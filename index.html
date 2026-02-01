@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Free community resources, immigration rights, and support services for Arizona residents. Know your rights and find help.">
+  <title>Community Resource Hub | Arizona</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a href="#main" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="nav">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <span>🏛️ Community Resource Hub</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="rights.html">Know Your Rights</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="library.html">Library</a></li>
+        <li><a href="help.html">Get Help</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+      <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="rights.html">Know Your Rights</a>
+      <a href="resources.html">Resources</a>
+      <a href="library.html">Library Services</a>
+      <a href="help.html">Get Help</a>
+      <a href="about.html">About</a>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container hero-content">
+      <h1>Your Guide to Resources & Rights in Arizona</h1>
+      <p>Free, accessible information for our community. Learn your rights, find legal aid, access healthcare, food, housing, and more.</p>
+      <div class="hero-buttons">
+        <a href="rights.html" class="btn btn-primary">Know Your Rights</a>
+        <a href="resources.html" class="btn btn-secondary">Find Resources</a>
+      </div>
+    </div>
+  </section>
+
+  <main id="main">
+    <!-- Alert Banner -->
+    <section class="section" style="padding-top: var(--space-8); padding-bottom: 0;">
+      <div class="container">
+        <div class="alert alert-warning">
+          <span class="alert-icon">⚠️</span>
+          <div>
+            <strong>Important Update:</strong> New immigration registration requirements may be in effect. 
+            <a href="resources-immigration.html">Learn more about recent policy changes →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Access Cards -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>How Can We Help You?</h2>
+          <p>Quick access to the most important resources and information</p>
+        </div>
+        <div class="cards-grid four-cols">
+          <a href="rights.html" class="card">
+            <div class="card-icon">🛡️</div>
+            <h3>Know Your Rights</h3>
+            <p>Constitutional protections everyone has, regardless of immigration status.</p>
+            <span class="card-link">Learn more</span>
+          </a>
+          <a href="resources-legal.html" class="card">
+            <div class="card-icon">⚖️</div>
+            <h3>Find Legal Help</h3>
+            <p>Free and low-cost immigration legal services in Phoenix and Arizona.</p>
+            <span class="card-link">Find help</span>
+          </a>
+          <a href="help.html" class="card">
+            <div class="card-icon">📞</div>
+            <h3>Emergency Contacts</h3>
+            <p>Important hotlines for immediate assistance and crisis support.</p>
+            <span class="card-link">View hotlines</span>
+          </a>
+          <a href="library.html" class="card">
+            <div class="card-icon">📚</div>
+            <h3>Library Services</h3>
+            <p>Free programs, resources, and community services at your local library.</p>
+            <span class="card-link">Explore</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resource Categories -->
+    <section class="section" style="background: var(--surface-alt);">
+      <div class="container">
+        <div class="section-header">
+          <h2>Community Resources</h2>
+          <p>Access free programs and services available in the Phoenix area</p>
+        </div>
+        <div class="cards-grid">
+          <a href="resources-immigration.html" class="card">
+            <div class="card-icon">🚨</div>
+            <h3>Immigration & ICE Safety</h3>
+            <p>Policy updates, know your rights during encounters, and safety guidelines.</p>
+            <span class="card-link">Learn more</span>
+          </a>
+          <a href="resources-healthcare.html" class="card">
+            <div class="card-icon">🏥</div>
+            <h3>Healthcare</h3>
+            <p>Free clinics, AHCCCS, prescription discounts, and community health centers.</p>
+            <span class="card-link">Find care</span>
+          </a>
+          <a href="resources-food.html" class="card">
+            <div class="card-icon">🍎</div>
+            <h3>Food Assistance</h3>
+            <p>Food banks, SNAP benefits, pantries, and meal programs near you.</p>
+            <span class="card-link">Find food</span>
+          </a>
+          <a href="resources-housing.html" class="card">
+            <div class="card-icon">🏠</div>
+            <h3>Housing Help</h3>
+            <p>Rental assistance, eviction prevention, and affordable housing programs.</p>
+            <span class="card-link">Get help</span>
+          </a>
+          <a href="resources-workers.html" class="card">
+            <div class="card-icon">👷</div>
+            <h3>Worker Rights</h3>
+            <p>Minimum wage, paid sick leave, workplace protections, and how to report violations.</p>
+            <span class="card-link">Learn more</span>
+          </a>
+          <a href="resources-legal.html" class="card">
+            <div class="card-icon">⚖️</div>
+            <h3>Legal Aid Directory</h3>
+            <p>Free immigration legal services, know your rights resources, and legal help.</p>
+            <span class="card-link">Find lawyers</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Emergency Help -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Need Immediate Help?</h2>
+          <p>Call these numbers for urgent assistance</p>
+        </div>
+        <div class="hotlines-grid">
+          <a href="tel:211" class="hotline-card">
+            <span class="hotline-icon">📞</span>
+            <div class="hotline-info">
+              <h3>211 Arizona</h3>
+              <p>Connect to all community resources 24/7</p>
+            </div>
+          </a>
+          <a href="tel:18003540365" class="hotline-card">
+            <span class="hotline-icon">⚖️</span>
+            <div class="hotline-info">
+              <h3>1-800-354-0365</h3>
+              <p>National Immigration Legal Hotline</p>
+            </div>
+          </a>
+        </div>
+        <p class="text-center mt-6">
+          <a href="help.html" class="btn btn-solid">View All Emergency Contacts</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" style="background: var(--surface-alt);">
+      <div class="container">
+        <div class="two-col" style="align-items: center;">
+          <div>
+            <h2>About This Project</h2>
+            <p>This website is an Individual Service Project created by a BASIS Peoria National Honor Society student. Our mission is to provide accessible, accurate information to help community members navigate resources and understand their rights.</p>
+            <p>We believe that <strong>education provides lasting empowerment</strong>. By making this information freely available, we hope to support those who need it most.</p>
+            <a href="about.html" class="btn btn-solid">Learn More About Us</a>
+          </div>
+          <div class="quick-links">
+            <h4>Quick Links</h4>
+            <a href="https://aclu.org/know-your-rights" target="_blank" rel="noopener">📄 ACLU Know Your Rights</a>
+            <a href="https://immigrationlawhelp.org" target="_blank" rel="noopener">⚖️ Immigration Law Help</a>
+            <a href="https://211arizona.org" target="_blank" rel="noopener">📞 211 Arizona</a>
+            <a href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener">📚 Phoenix Public Library</a>
+            <a href="https://healthearizonaplus.gov" target="_blank" rel="noopener">🏥 Health-e-Arizona</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>🏛️ Community Resource Hub</h3>
+          <p>An NHS Individual Service Project providing free educational resources for the Arizona community.</p>
+        </div>
+        <div>
+          <h4>Pages</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="rights.html">Know Your Rights</a></li>
+            <li><a href="resources.html">Resources</a></li>
+            <li><a href="help.html">Get Help</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul class="footer-links">
+            <li><a href="resources-legal.html">Legal Aid</a></li>
+            <li><a href="resources-healthcare.html">Healthcare</a></li>
+            <li><a href="resources-food.html">Food Assistance</a></li>
+            <li><a href="resources-housing.html">Housing Help</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>External Links</h4>
+          <ul class="footer-links">
+            <li><a href="https://aclu.org/know-your-rights" target="_blank" rel="noopener">ACLU</a></li>
+            <li><a href="https://211arizona.org" target="_blank" rel="noopener">211 Arizona</a></li>
+            <li><a href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener">Phoenix Library</a></li>
+            <li><a href="https://azahcccs.gov" target="_blank" rel="noopener">AHCCCS</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Community Resource Hub. An NHS Individual Service Project. Information is for educational purposes only.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>

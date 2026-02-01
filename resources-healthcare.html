@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Free healthcare resources in Phoenix, Arizona. Community health centers, free clinics, AHCCCS, and prescription discounts.">
+    <title>Healthcare Resources | Community Resource Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span>🏛️ Community Resource Hub</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rights.html">Know Your Rights</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="help.html">Get Help</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="rights.html">Know Your Rights</a>
+            <a href="resources.html">Resources</a>
+            <a href="library.html">Library Services</a>
+            <a href="help.html">Get Help</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="resources.html">Resources</a>
+                <span>/</span>
+                <span>Healthcare</span>
+            </div>
+            <h1>🏥 Healthcare Resources</h1>
+            <p>Free and low-cost healthcare options in Phoenix and Arizona. Find community health centers, free clinics,
+                and insurance programs.</p>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section">
+            <div class="container">
+                <!-- Community Health Centers -->
+                <h2 class="mb-6">Community Health Centers</h2>
+                <p class="mb-4">Community Health Centers offer primary care to everyone, regardless of insurance status.
+                    They use a <strong>sliding fee scale</strong> based on your income.</p>
+
+                <div class="resource-list mb-8">
+                    <div class="resource-item">
+                        <h4>
+                            NOAH (Neighborhood Outreach Access to Health)
+                            <span class="badge badge-success">Sliding Fee</span>
+                        </h4>
+                        <p class="meta">📍 Multiple Phoenix locations</p>
+                        <p>Provides enrollment assistance for AHCCCS, Medicare, SNAP/EBT, and offers a sliding fee scale
+                            for uninsured patients. Full primary care services.</p>
+                        <div class="links">
+                            <a href="https://www.noahhelps.org" target="_blank" rel="noopener">🌐 noahhelps.org →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>
+                            Adelante Healthcare
+                            <span class="badge badge-success">Sliding Fee</span>
+                        </h4>
+                        <p class="meta">📍 Multiple Phoenix locations</p>
+                        <p>Comprehensive primary care with sliding fee discount based on income. Helps patients apply
+                            for AHCCCS, SNAP, and TANF.</p>
+                        <div class="links">
+                            <a href="https://www.adelantehealthcare.com" target="_blank" rel="noopener">🌐
+                                adelantehealthcare.com →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Free Mobile Clinics -->
+                <h2 class="mb-6">Free Mobile Clinics</h2>
+
+                <div class="resource-item mb-8">
+                    <h4>
+                        Remote Area Medical (RAM)
+                        <span class="badge badge-primary">100% Free</span>
+                    </h4>
+                    <p>Free mobile clinics offering <strong>medical, dental, and vision services</strong>. No ID, proof
+                        of income, or insurance required. First-come, first-served basis.</p>
+                    <div class="alert alert-success mt-4">
+                        <span class="alert-icon">✓</span>
+                        <div><strong>No requirements:</strong> No ID needed. No insurance needed. No proof of income
+                            needed.</div>
+                    </div>
+                    <div class="links mt-4">
+                        <a href="https://www.ramusa.org" target="_blank" rel="noopener">🌐 Check clinic schedule at
+                            ramusa.org →</a>
+                    </div>
+                </div>
+
+                <!-- Insurance Programs -->
+                <h2 class="mb-6">Insurance & Coverage Programs</h2>
+
+                <div class="cards-grid mb-8">
+                    <div class="card">
+                        <h4>AHCCCS (Arizona Medicaid)</h4>
+                        <p>Arizona's Medicaid program provides free or low-cost health coverage for eligible residents.
+                            Income-based eligibility.</p>
+                        <div class="links mt-4">
+                            <a href="https://www.azahcccs.gov" target="_blank" rel="noopener">Learn more →</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>Health-e-Arizona Plus</h4>
+                        <p>Online portal to apply for AHCCCS, SNAP, and cash assistance all in one place.</p>
+                        <div class="links mt-4">
+                            <a href="https://www.healthearizonaplus.gov" target="_blank" rel="noopener">Apply now →</a>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h4>KidsCare (CHIP)</h4>
+                        <p>Low-cost health insurance for children in families who earn too much for AHCCCS but can't
+                            afford private insurance.</p>
+                        <div class="links mt-4">
+                            <a href="https://www.azahcccs.gov/Members/GetCovered/Categories/KidsCare.html"
+                                target="_blank" rel="noopener">Learn more →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prescription Help -->
+                <h2 class="mb-6">Prescription Discounts</h2>
+
+                <div class="resource-item mb-8">
+                    <h4>
+                        AZRx Prescription Discount Card
+                        <span class="badge badge-primary">FREE</span>
+                    </h4>
+                    <p>A <strong>FREE discount card</strong> that can save Arizonans up to 80% on prescription drugs. No
+                        age limits. No income limits. No enrollment. Just print and use!</p>
+                    <div class="alert alert-info mt-4">
+                        <span class="alert-icon">💊</span>
+                        <div>Works at most pharmacies including Walgreens, CVS, Walmart, and more.</div>
+                    </div>
+                    <div class="links mt-4">
+                        <a href="https://www.arrayrx.com" target="_blank" rel="noopener">🌐 Get your free card at
+                            arrayrx.com →</a>
+                    </div>
+                </div>
+
+                <!-- Mental Health -->
+                <h2 class="mb-6">Mental Health Resources</h2>
+
+                <div class="resource-list mb-8">
+                    <div class="resource-item">
+                        <h4>Mercy Care</h4>
+                        <p>Provides physical and behavioral health coverage. Offers free behavioral health services for
+                            Phoenix residents.</p>
+                        <div class="links">
+                            <a href="https://www.mercycareaz.org" target="_blank" rel="noopener">🌐 mercycareaz.org
+                                →</a>
+                        </div>
+                    </div>
+                    <div class="resource-item">
+                        <h4>988 Suicide & Crisis Lifeline</h4>
+                        <p>Free, confidential support 24/7 for anyone in mental health crisis.</p>
+                        <div class="links">
+                            <a href="tel:988">📞 Call or text: 988</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Find More -->
+                <h2 class="mb-6">Find Healthcare Near You</h2>
+
+                <div class="cards-grid">
+                    <a href="https://www.azdhs.gov" target="_blank" rel="noopener" class="card">
+                        <h4>AZ Dept. of Health Services</h4>
+                        <p>Find free/low-cost health services on a sliding fee scale.</p>
+                        <span class="card-link">Visit site</span>
+                    </a>
+                    <a href="https://www.aachc.org" target="_blank" rel="noopener" class="card">
+                        <h4>AZ Community Health Centers</h4>
+                        <p>Directory of community health centers across Arizona.</p>
+                        <span class="card-link">Visit site</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>🏛️ Community Resource Hub</h3>
+                    <p>An NHS Individual Service Project providing free educational resources for the Arizona community.
+                    </p>
+                </div>
+                <div>
+                    <h4>Pages</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="help.html">Get Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="resources-legal.html">Legal Aid</a></li>
+                        <li><a href="resources-healthcare.html">Healthcare</a></li>
+                        <li><a href="resources-food.html">Food Assistance</a></li>
+                        <li><a href="resources-housing.html">Housing Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>External Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://aclu.org/know-your-rights" target="_blank" rel="noopener">ACLU</a></li>
+                        <li><a href="https://211arizona.org" target="_blank" rel="noopener">211 Arizona</a></li>
+                        <li><a href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener">Phoenix
+                                Library</a></li>
+                        <li><a href="https://azahcccs.gov" target="_blank" rel="noopener">AHCCCS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Community Resource Hub. An NHS Individual Service Project. Information is for educational
+                    purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>

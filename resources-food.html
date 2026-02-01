@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Food assistance in Phoenix, Arizona. Find food banks, SNAP benefits, pantries, and meal programs near you.">
+    <title>Food Assistance | Community Resource Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span>🏛️ Community Resource Hub</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rights.html">Know Your Rights</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="help.html">Get Help</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="rights.html">Know Your Rights</a>
+            <a href="resources.html">Resources</a>
+            <a href="library.html">Library Services</a>
+            <a href="help.html">Get Help</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="resources.html">Resources</a>
+                <span>/</span>
+                <span>Food Assistance</span>
+            </div>
+            <h1>🍎 Food Assistance</h1>
+            <p>Find food banks, pantries, SNAP benefits, and meal programs in the Phoenix area. No one should go hungry.
+            </p>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section">
+            <div class="container">
+                <!-- Quick Find -->
+                <div class="alert alert-info mb-8">
+                    <span class="alert-icon">🔍</span>
+                    <div>
+                        <strong>Need food now?</strong> Call <a href="tel:211">211</a> or visit <a
+                            href="https://www.azfoodbanks.org" target="_blank" rel="noopener">azfoodbanks.org</a> to
+                        find the nearest food distribution site.
+                    </div>
+                </div>
+
+                <!-- Major Food Banks -->
+                <h2 class="mb-6">Major Food Banks</h2>
+
+                <div class="resource-list mb-8">
+                    <div class="resource-item">
+                        <h4>St. Mary's Food Bank Alliance</h4>
+                        <p class="meta">📍 Multiple distribution sites across Phoenix</p>
+                        <p>The largest food bank in Arizona, distributing food to individuals and families throughout
+                            Phoenix and other counties. Multiple distribution locations available.</p>
+                        <div class="links">
+                            <a href="tel:6022423663">📞 (602) 242-3663</a>
+                            <a href="https://www.stmarysfoodbank.org" target="_blank" rel="noopener">🌐
+                                stmarysfoodbank.org →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>Desert Mission Food Bank</h4>
+                        <p class="meta">📍 Specific zip codes in Phoenix</p>
+                        <p>Emergency food for individuals and families. Also offers senior food boxes, infant emergency
+                            food programs, and nutrition education.</p>
+                        <div class="links">
+                            <a href="https://www.desertmission.com" target="_blank" rel="noopener">🌐 desertmission.com
+                                →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>Society of St. Vincent de Paul</h4>
+                        <p class="meta">📍 Phoenix area</p>
+                        <p>Provides hot meals, food boxes, and community dining programs to address food insecurity.</p>
+                        <div class="links">
+                            <a href="https://www.stvincentdepaul.net" target="_blank" rel="noopener">🌐
+                                stvincentdepaul.net →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>Nourish Phoenix</h4>
+                        <p class="meta">📍 Phoenix area</p>
+                        <p>Provides food, clothing, toiletries, and other basic necessities. Also offers education and
+                            employment assistance.</p>
+                        <div class="links">
+                            <a href="https://www.nourishphx.org" target="_blank" rel="noopener">🌐 nourishphx.org →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Find Food Near You -->
+                <h2 class="mb-6">Find Food Near You</h2>
+
+                <div class="cards-grid mb-8">
+                    <a href="https://www.azfoodbanks.org" target="_blank" rel="noopener" class="card">
+                        <div class="card-icon">🗺️</div>
+                        <h4>Arizona Food Bank Network</h4>
+                        <p>Use the "Find a Food Bank" tool to locate food pantries, soup kitchens, and emergency food
+                            near you.</p>
+                        <span class="card-link">Find food</span>
+                    </a>
+                    <a href="https://www.phoenix.gov/humanservices/programs/hunger" target="_blank" rel="noopener"
+                        class="card">
+                        <div class="card-icon">🏛️</div>
+                        <h4>PHX Hunger Relief</h4>
+                        <p>City of Phoenix program in partnership with St. Mary's Food Bank to ensure residents have
+                            access to nutritious meals.</p>
+                        <span class="card-link">Learn more</span>
+                    </a>
+                </div>
+
+                <!-- Government Programs -->
+                <h2 class="mb-6">Government Assistance Programs</h2>
+
+                <div class="resource-list mb-8">
+                    <div class="resource-item">
+                        <h4>
+                            SNAP (Food Stamps)
+                            <span class="badge badge-success">Monthly Benefits</span>
+                        </h4>
+                        <p>The Supplemental Nutrition Assistance Program provides monthly benefits to purchase
+                            groceries. Managed by Arizona Department of Economic Security (DES).</p>
+                        <div class="links">
+                            <a href="https://www.healthearizonaplus.gov" target="_blank" rel="noopener">📝 Apply at
+                                Health-e-Arizona Plus →</a>
+                            <a href="https://des.az.gov/services/basic-needs/food-assistance" target="_blank"
+                                rel="noopener">🌐 Learn more →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>
+                            Double Up Arizona
+                            <span class="badge badge-primary">2x Your SNAP</span>
+                        </h4>
+                        <p>Get <strong>$1 extra for every $1 you spend</strong> on Arizona-grown fruits and vegetables
+                            with your SNAP benefits. Up to $30/day extra at participating locations!</p>
+                        <div class="alert alert-success mt-4">
+                            <span class="alert-icon">💰</span>
+                            <div>Spend $10 on AZ produce → Get $10 more FREE!</div>
+                        </div>
+                        <div class="links mt-4">
+                            <a href="https://www.doubleupaz.org" target="_blank" rel="noopener">🌐 Find participating
+                                locations →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>WIC (Women, Infants, Children)</h4>
+                        <p>Nutrition program for pregnant women, new mothers, and children under 5. Provides food,
+                            nutrition education, and healthcare referrals.</p>
+                        <div class="links">
+                            <a href="https://www.azdhs.gov/prevention/azwic/" target="_blank" rel="noopener">🌐 Arizona
+                                WIC →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Pantries -->
+                <h2 class="mb-6">More Food Pantries</h2>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Organization</th>
+                                <th>Services</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Olive Branch Community of Hope</td>
+                                <td>Food pantry</td>
+                            </tr>
+                            <tr>
+                                <td>Operation Care Food Bank</td>
+                                <td>Food distribution</td>
+                            </tr>
+                            <tr>
+                                <td>First Harvest Food Pantry</td>
+                                <td>Food pantry</td>
+                            </tr>
+                            <tr>
+                                <td>Joshua Tree Feeding Program</td>
+                                <td>Hot meals & food boxes</td>
+                            </tr>
+                            <tr>
+                                <td>Friendly House Food Pantry</td>
+                                <td>Food pantry</td>
+                            </tr>
+                            <tr>
+                                <td>Life Bridge Resource Center</td>
+                                <td>Food & emergency assistance</td>
+                            </tr>
+                            <tr>
+                                <td>Neighborhood Ministries</td>
+                                <td>Food & community services</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <p class="text-center mt-6">
+                    <a href="tel:211" class="btn btn-solid">📞 Call 211 for More Options</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>🏛️ Community Resource Hub</h3>
+                    <p>An NHS Individual Service Project providing free educational resources for the Arizona community.
+                    </p>
+                </div>
+                <div>
+                    <h4>Pages</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="help.html">Get Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="resources-legal.html">Legal Aid</a></li>
+                        <li><a href="resources-healthcare.html">Healthcare</a></li>
+                        <li><a href="resources-food.html">Food Assistance</a></li>
+                        <li><a href="resources-housing.html">Housing Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>External Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://aclu.org/know-your-rights" target="_blank" rel="noopener">ACLU</a></li>
+                        <li><a href="https://211arizona.org" target="_blank" rel="noopener">211 Arizona</a></li>
+                        <li><a href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener">Phoenix
+                                Library</a></li>
+                        <li><a href="https://azahcccs.gov" target="_blank" rel="noopener">AHCCCS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Community Resource Hub. An NHS Individual Service Project. Information is for educational
+                    purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>

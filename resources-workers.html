@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Worker rights in Arizona. Minimum wage, paid sick leave, workplace protections, and how to report violations.">
+    <title>Worker Rights | Community Resource Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span>🏛️ Community Resource Hub</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rights.html">Know Your Rights</a></li>
+                <li><a href="resources.html" class="active">Resources</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="help.html">Get Help</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="rights.html">Know Your Rights</a>
+            <a href="resources.html">Resources</a>
+            <a href="library.html">Library Services</a>
+            <a href="help.html">Get Help</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <a href="resources.html">Resources</a>
+                <span>/</span>
+                <span>Worker Rights</span>
+            </div>
+            <h1>👷 Worker Rights</h1>
+            <p>Know your workplace rights in Arizona. Minimum wage, paid sick leave, protections, and how to report
+                violations.</p>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section">
+            <div class="container">
+                <!-- Key Info -->
+                <div class="alert alert-info mb-8">
+                    <span class="alert-icon">ℹ️</span>
+                    <div>
+                        <strong>All workers have rights</strong>, regardless of immigration status. Arizona law protects
+                        ALL employees from wage theft, unsafe conditions, and discrimination.
+                    </div>
+                </div>
+
+                <!-- Minimum Wage -->
+                <h2 class="mb-6">Minimum Wage in Arizona (2025)</h2>
+
+                <div class="cards-grid mb-8">
+                    <div class="card text-center">
+                        <div style="font-size: 3rem; font-weight: 700; color: var(--primary);">$14.70</div>
+                        <h4>Arizona Minimum Wage</h4>
+                        <p>Per hour as of January 1, 2025</p>
+                    </div>
+                    <div class="card text-center">
+                        <div style="font-size: 3rem; font-weight: 700; color: var(--secondary);">$11.70</div>
+                        <h4>Tipped Minimum Wage</h4>
+                        <p>Per hour (with tips making up the difference)</p>
+                    </div>
+                </div>
+
+                <div class="alert alert-success mb-8">
+                    <span class="alert-icon">💰</span>
+                    <div>
+                        <strong>Annual increases:</strong> Arizona's minimum wage adjusts annually based on the cost of
+                        living. It was established by Arizona's Fair Wages and Healthy Families Act (Proposition 206).
+                    </div>
+                </div>
+
+                <!-- Paid Sick Leave -->
+                <h2 class="mb-6">Paid Sick Leave</h2>
+
+                <div class="resource-item mb-8">
+                    <h4>Arizona Paid Sick Leave Law</h4>
+                    <p>Under the Fair Wages and Healthy Families Act, most Arizona employees earn <strong>paid sick
+                            time</strong>:</p>
+
+                    <div class="table-wrapper mt-4">
+                        <table>
+                            <thead>
+                                <tr>
+                                    <th>Employer Size</th>
+                                    <th>Sick Time Earned</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td>15+ employees</td>
+                                    <td>1 hour for every 30 hours worked (up to 40 hours/year)</td>
+                                </tr>
+                                <tr>
+                                    <td>Fewer than 15 employees</td>
+                                    <td>1 hour for every 30 hours worked (up to 24 hours/year)</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="mt-4"><strong>You can use paid sick time for:</strong></p>
+                    <ul style="margin-left: var(--space-6);">
+                        <li>Your own illness, injury, or medical appointments</li>
+                        <li>Caring for a sick family member</li>
+                        <li>Closures due to public health emergencies</li>
+                        <li>Absences related to domestic violence, sexual violence, or stalking</li>
+                    </ul>
+                </div>
+
+                <!-- Workplace Safety -->
+                <h2 class="mb-6">Workplace Safety & Protections</h2>
+
+                <div class="accordion mb-8">
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <span>🦺 Right to a Safe Workplace</span>
+                            <span class="accordion-icon">▼</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                <p>Under federal OSHA and Arizona OSHA laws, you have the right to work in a safe
+                                    environment. Your employer must provide proper safety equipment and training.</p>
+                                <p><strong>Report unsafe conditions to:</strong> <a href="https://www.osha.gov"
+                                        target="_blank" rel="noopener">OSHA.gov</a> or call <a
+                                        href="tel:18003216742">1-800-321-6742</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <span>🚫 Protection from Discrimination</span>
+                            <span class="accordion-icon">▼</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                <p>It is illegal (under federal Title VII) for employers to discriminate based on race,
+                                    color, national origin, religion, sex, or disability.</p>
+                                <p><strong>File a complaint:</strong> <a href="https://www.eeoc.gov" target="_blank"
+                                        rel="noopener">U.S. Equal Employment Opportunity Commission (EEOC)</a></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <span>🛑 Protection from Retaliation</span>
+                            <span class="accordion-icon">▼</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                <p>Your employer <strong>cannot retaliate</strong> against you for exercising your
+                                    rights, such as filing a complaint, reporting unsafe conditions, or using paid sick
+                                    leave.</p>
+                                <p>Retaliation includes firing, demoting, reducing hours, or harassment.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <span>💰 Protection from Wage Theft</span>
+                            <span class="accordion-icon">▼</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                <p>Employers must pay you for all hours worked. Wage theft includes:</p>
+                                <ul style="margin-left: var(--space-6);">
+                                    <li>Not paying minimum wage</li>
+                                    <li>Not paying overtime (1.5x for 40+ hours/week)</li>
+                                    <li>Illegal deductions from pay</li>
+                                    <li>Not providing final paycheck after termination</li>
+                                </ul>
+                                <p class="mt-4"><strong>Report wage theft:</strong> <a
+                                        href="https://www.azica.gov/forms/labor-wage-claim/" target="_blank"
+                                        rel="noopener">Arizona Industrial Commission</a></p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Report Violations -->
+                <h2 class="mb-6">How to Report Violations</h2>
+
+                <div class="resource-list mb-8">
+                    <div class="resource-item">
+                        <h4>Arizona Industrial Commission</h4>
+                        <p>File wage claims for unpaid wages, minimum wage violations, or illegal deductions.</p>
+                        <div class="links">
+                            <a href="https://www.azica.gov" target="_blank" rel="noopener">🌐 azica.gov →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>U.S. Department of Labor</h4>
+                        <p>Report federal labor violations including overtime, child labor, and FMLA issues.</p>
+                        <div class="links">
+                            <a href="tel:18664872365">📞 1-866-487-2365</a>
+                            <a href="https://www.dol.gov" target="_blank" rel="noopener">🌐 dol.gov →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>OSHA (Workplace Safety)</h4>
+                        <p>Report unsafe working conditions or workplace safety violations.</p>
+                        <div class="links">
+                            <a href="tel:18003216742">📞 1-800-321-OSHA (6742)</a>
+                            <a href="https://www.osha.gov" target="_blank" rel="noopener">🌐 osha.gov →</a>
+                        </div>
+                    </div>
+
+                    <div class="resource-item">
+                        <h4>EEOC (Discrimination)</h4>
+                        <p>Report workplace discrimination based on protected characteristics.</p>
+                        <div class="links">
+                            <a href="tel:18006694000">📞 1-800-669-4000</a>
+                            <a href="https://www.eeoc.gov" target="_blank" rel="noopener">🌐 eeoc.gov →</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Immigration Note -->
+                <div class="alert alert-warning">
+                    <span class="alert-icon">⚠️</span>
+                    <div>
+                        <strong>Note for immigrant workers:</strong> You have the same workplace rights as any other
+                        worker, regardless of immigration status. Employers cannot threaten you with deportation for
+                        exercising your rights. If this happens, report it!
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>🏛️ Community Resource Hub</h3>
+                    <p>An NHS Individual Service Project providing free educational resources for the Arizona community.
+                    </p>
+                </div>
+                <div>
+                    <h4>Pages</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="help.html">Get Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="resources-legal.html">Legal Aid</a></li>
+                        <li><a href="resources-healthcare.html">Healthcare</a></li>
+                        <li><a href="resources-food.html">Food Assistance</a></li>
+                        <li><a href="resources-housing.html">Housing Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>External Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://aclu.org/know-your-rights" target="_blank" rel="noopener">ACLU</a></li>
+                        <li><a href="https://211arizona.org" target="_blank" rel="noopener">211 Arizona</a></li>
+                        <li><a href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener">Phoenix
+                                Library</a></li>
+                        <li><a href="https://azahcccs.gov" target="_blank" rel="noopener">AHCCCS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Community Resource Hub. An NHS Individual Service Project. Information is for educational
+                    purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+
+        function toggleAccordion(header) {
+            const item = header.parentElement;
+            item.classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>

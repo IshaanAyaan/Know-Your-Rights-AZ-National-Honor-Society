@@ -1,0 +1,12 @@
+# Planning and research documents
+layout.md
+project_plan.md
+political_resources.md
+
+# macOS files
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*~

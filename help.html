@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Emergency contacts and hotlines for Arizona. Call for help with legal aid, crisis support, food, housing, and more.">
+    <title>Get Help | Community Resource Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span>🏛️ Community Resource Hub</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rights.html">Know Your Rights</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="library.html">Library</a></li>
+                <li><a href="help.html" class="active">Get Help</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="rights.html">Know Your Rights</a>
+            <a href="resources.html">Resources</a>
+            <a href="library.html">Library Services</a>
+            <a href="help.html">Get Help</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Get Help</span>
+            </div>
+            <h1>📞 Get Help Now</h1>
+            <p>Emergency contacts and hotlines for immediate assistance. All numbers are free to call.</p>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section">
+            <div class="container">
+                <!-- Emergency -->
+                <div class="alert alert-danger mb-8">
+                    <span class="alert-icon">🚨</span>
+                    <div>
+                        <strong>Life-threatening emergency?</strong> Call <a href="tel:911"><strong>911</strong></a>
+                        immediately.
+                    </div>
+                </div>
+
+                <!-- Primary Hotlines -->
+                <h2 class="mb-6">Primary Resource Hotlines</h2>
+
+                <div class="hotlines-grid mb-8">
+                    <a href="tel:211" class="hotline-card">
+                        <span class="hotline-icon">📞</span>
+                        <div class="hotline-info">
+                            <h3>211 Arizona</h3>
+                            <p>24/7 connection to ALL community resources</p>
+                        </div>
+                    </a>
+                    <a href="tel:18003540365" class="hotline-card">
+                        <span class="hotline-icon">⚖️</span>
+                        <div class="hotline-info">
+                            <h3>1-800-354-0365</h3>
+                            <p>National Immigration Legal Hotline</p>
+                        </div>
+                    </a>
+                </div>
+
+                <!-- All Hotlines Table -->
+                <h2 class="mb-6">All Emergency Hotlines</h2>
+
+                <div class="table-wrapper mb-8">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Category</th>
+                                <th>Hotline Name</th>
+                                <th>Phone Number</th>
+                                <th>Hours</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Emergency</strong></td>
+                                <td>Police, Fire, Medical Emergency</td>
+                                <td><a href="tel:911">911</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>All Resources</strong></td>
+                                <td>211 Arizona</td>
+                                <td><a href="tel:211">211</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Immigration Legal</strong></td>
+                                <td>National Immigration Legal Services</td>
+                                <td><a href="tel:18003540365">1-800-354-0365</a></td>
+                                <td>Business hours</td>
+                            </tr>
+                            <tr>
+                                <td><strong>ICE Detention</strong></td>
+                                <td>ICE Detention Reporting & Information</td>
+                                <td><a href="tel:18885473754">1-888-547-3754</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mental Health</strong></td>
+                                <td>988 Suicide & Crisis Lifeline</td>
+                                <td><a href="tel:988">988</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Mental Health</strong></td>
+                                <td>SAMHSA National Helpline</td>
+                                <td><a href="tel:18006624357">1-800-662-4357</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Domestic Violence</strong></td>
+                                <td>National Domestic Violence Hotline</td>
+                                <td><a href="tel:18007997233">1-800-799-7233</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Domestic Violence</strong></td>
+                                <td>Arizona DV Hotline</td>
+                                <td><a href="tel:18007821402">1-800-782-1402</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Child Abuse</strong></td>
+                                <td>Child Protective Services</td>
+                                <td><a href="tel:18884SOS-CHILD">1-888-SOS-CHILD</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Poison</strong></td>
+                                <td>Arizona Poison Control</td>
+                                <td><a href="tel:18002221222">1-800-222-1222</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Human Trafficking</strong></td>
+                                <td>National Human Trafficking Hotline</td>
+                                <td><a href="tel:18883737888">1-888-373-7888</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Sexual Assault</strong></td>
+                                <td>RAINN National Sexual Assault Hotline</td>
+                                <td><a href="tel:18006564673">1-800-656-4673</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Veterans</strong></td>
+                                <td>Veterans Crisis Line</td>
+                                <td><a href="tel:988">988 (then press 1)</a></td>
+                                <td>24/7</td>
+                            </tr>
+                            <tr>
+                                <td><strong>LGBTQ+ Youth</strong></td>
+                                <td>Trevor Project</td>
+                                <td><a href="tel:18664887386">1-866-488-7386</a></td>
+                                <td>24/7</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Text Lines -->
+                <h2 class="mb-6">Text-Based Help</h2>
+
+                <div class="cards-grid mb-8">
+                    <div class="card">
+                        <h4>Crisis Text Line</h4>
+                        <p>Text <strong>HOME</strong> to <strong>741741</strong></p>
+                        <p class="text-muted">Free 24/7 crisis support via text</p>
+                    </div>
+                    <div class="card">
+                        <h4>SAMHSA Disaster Distress</h4>
+                        <p>Text <strong>TALKWITHUS</strong> to <strong>66746</strong></p>
+                        <p class="text-muted">Crisis counseling and support</p>
+                    </div>
+                    <div class="card">
+                        <h4>Trevor Project (LGBTQ+)</h4>
+                        <p>Text <strong>START</strong> to <strong>678-678</strong></p>
+                        <p class="text-muted">Support for LGBTQ+ youth</p>
+                    </div>
+                </div>
+
+                <!-- Category Links -->
+                <h2 class="mb-6">Find Resources by Category</h2>
+
+                <div class="cards-grid four-cols mb-8">
+                    <a href="resources-legal.html" class="card text-center">
+                        <div class="card-icon" style="margin: 0 auto var(--space-4);">⚖️</div>
+                        <h4>Legal Aid</h4>
+                    </a>
+                    <a href="resources-healthcare.html" class="card text-center">
+                        <div class="card-icon" style="margin: 0 auto var(--space-4);">🏥</div>
+                        <h4>Healthcare</h4>
+                    </a>
+                    <a href="resources-food.html" class="card text-center">
+                        <div class="card-icon" style="margin: 0 auto var(--space-4);">🍎</div>
+                        <h4>Food</h4>
+                    </a>
+                    <a href="resources-housing.html" class="card text-center">
+                        <div class="card-icon" style="margin: 0 auto var(--space-4);">🏠</div>
+                        <h4>Housing</h4>
+                    </a>
+                </div>
+
+                <!-- Important Note -->
+                <div class="alert alert-info">
+                    <span class="alert-icon">ℹ️</span>
+                    <div>
+                        <strong>Don't know where to start?</strong> Call <a href="tel:211"><strong>211</strong></a>.
+                        They can connect you to the right resources for your situation, 24 hours a day, 7 days a week,
+                        in multiple languages.
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>🏛️ Community Resource Hub</h3>
+                    <p>An NHS Individual Service Project providing free educational resources for the Arizona community.
+                    </p>
+                </div>
+                <div>
+                    <h4>Pages</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="help.html">Get Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="resources-legal.html">Legal Aid</a></li>
+                        <li><a href="resources-healthcare.html">Healthcare</a></li>
+                        <li><a href="resources-food.html">Food Assistance</a></li>
+                        <li><a href="resources-housing.html">Housing Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>External Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://aclu.org/know-your-rights" target="_blank" rel="noopener">ACLU</a></li>
+                        <li><a href="https://211arizona.org" target="_blank" rel="noopener">211 Arizona</a></li>
+                        <li><a href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener">Phoenix
+                                Library</a></li>
+                        <li><a href="https://azahcccs.gov" target="_blank" rel="noopener">AHCCCS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Community Resource Hub. An NHS Individual Service Project. Information is for educational
+                    purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>

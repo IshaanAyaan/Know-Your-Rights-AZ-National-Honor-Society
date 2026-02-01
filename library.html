@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Phoenix Public Library services and programs. Free computer access, ESL classes, citizenship prep, and community resources.">
+    <title>Library Services | Community Resource Hub</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <a href="#main" class="skip-link">Skip to main content</a>
+
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span>🏛️ Community Resource Hub</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="rights.html">Know Your Rights</a></li>
+                <li><a href="resources.html">Resources</a></li>
+                <li><a href="library.html" class="active">Library</a></li>
+                <li><a href="help.html">Get Help</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+            <button class="nav-toggle" aria-label="Toggle menu" onclick="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html">Home</a>
+            <a href="rights.html">Know Your Rights</a>
+            <a href="resources.html">Resources</a>
+            <a href="library.html">Library Services</a>
+            <a href="help.html">Get Help</a>
+            <a href="about.html">About</a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Library Services</span>
+            </div>
+            <h1>📚 Library Services</h1>
+            <p>Your public library is a free community resource. Discover programs, services, and support available at
+                Phoenix area libraries.</p>
+        </div>
+    </header>
+
+    <main id="main">
+        <section class="section">
+            <div class="container">
+                <!-- Featured Library -->
+                <div class="alert alert-info mb-8">
+                    <span class="alert-icon">📍</span>
+                    <div>
+                        <strong>Featured Partner: Agave Library</strong><br>
+                        23550 N 36th Ave, Glendale, AZ 85310<br>
+                        <a href="https://www.phoenixpubliclibrary.org" target="_blank"
+                            rel="noopener">phoenixpubliclibrary.org</a>
+                    </div>
+                </div>
+
+                <!-- Free Services -->
+                <h2 class="mb-6">Free Library Services</h2>
+
+                <div class="cards-grid mb-8">
+                    <div class="card">
+                        <div class="card-icon">💻</div>
+                        <h4>Computer & Internet Access</h4>
+                        <p>Free computer use, WiFi, and printing services at all library branches.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">📖</div>
+                        <h4>Books & Media</h4>
+                        <p>Borrow books, audiobooks, DVDs, magazines, and digital content for free.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">👶</div>
+                        <h4>Children's Programs</h4>
+                        <p>Story times, summer reading programs, homework help, and STEM activities.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🌍</div>
+                        <h4>ESL & Language Learning</h4>
+                        <p>English conversation groups, ESL classes, and language learning resources.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">🇺🇸</div>
+                        <h4>Citizenship Preparation</h4>
+                        <p>Resources and programs to help prepare for the U.S. citizenship test.</p>
+                    </div>
+                    <div class="card">
+                        <div class="card-icon">💼</div>
+                        <h4>Job & Career Help</h4>
+                        <p>Resume assistance, job search resources, and career development programs.</p>
+                    </div>
+                </div>
+
+                <!-- Get a Library Card -->
+                <h2 class="mb-6">Get a FREE Library Card</h2>
+
+                <div class="resource-item mb-8">
+                    <h4>How to Get Your Card</h4>
+                    <p>Library cards are <strong>FREE</strong> for all Arizona residents. You can sign up in person at
+                        any branch or online.</p>
+
+                    <div class="steps mt-4">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <div class="step-content">
+                                <h4>Visit Any Library Branch</h4>
+                                <p>Bring a valid ID and proof of current address.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <div class="step-content">
+                                <h4>Or Apply Online</h4>
+                                <p>Start the application at phoenixpubliclibrary.org and pick up your card at any
+                                    branch.</p>
+                            </div>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <div class="step-content">
+                                <h4>Start Using Library Services</h4>
+                                <p>Borrow books, use computers, access digital resources, and attend programs!</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="links mt-6">
+                        <a href="https://www.phoenixpubliclibrary.org/services/library-cards" target="_blank"
+                            rel="noopener" class="btn btn-solid">Get Your Library Card →</a>
+                    </div>
+                </div>
+
+                <!-- Digital Resources -->
+                <h2 class="mb-6">Free Digital Resources</h2>
+
+                <p class="mb-4">With your library card, you can access these digital platforms <strong>for
+                        free</strong>:</p>
+
+                <div class="table-wrapper mb-8">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Resource</th>
+                                <th>What It Offers</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Libby / OverDrive</strong></td>
+                                <td>Free eBooks and audiobooks on your phone/tablet</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Kanopy</strong></td>
+                                <td>Free streaming movies and documentaries</td>
+                            </tr>
+                            <tr>
+                                <td><strong>LinkedIn Learning</strong></td>
+                                <td>Free online courses on business, tech, and creative skills</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Rosetta Stone</strong></td>
+                                <td>Free language learning in 30+ languages</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pronunciator</strong></td>
+                                <td>Language learning with ESL resources</td>
+                            </tr>
+                            <tr>
+                                <td><strong>LearningExpress</strong></td>
+                                <td>Practice tests for GED, citizenship, and career exams</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- Community Programs -->
+                <h2 class="mb-6">Community Programs</h2>
+
+                <div class="accordion mb-8">
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <span>🗣️ English Conversation Groups</span>
+                            <span class="accordion-icon">▼</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                <p>Practice speaking English in a friendly, supportive environment. Free and open to all
+                                    levels.</p>
+                                <p>Check your local branch for schedules.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <span>🇺🇸 Citizenship Preparation</span>
+                            <span class="accordion-icon">▼</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                <p>Resources to help you prepare for the U.S. naturalization test, including:</p>
+                                <ul style="margin-left: var(--space-6);">
+                                    <li>Citizenship corner with study materials</li>
+                                    <li>Practice tests (LearningExpress)</li>
+                                    <li>Civics and history resources</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <span>💼 Job Help & Career Services</span>
+                            <span class="accordion-icon">▼</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                <p>Libraries offer free help with:</p>
+                                <ul style="margin-left: var(--space-6);">
+                                    <li>Resume writing and review</li>
+                                    <li>Online job applications</li>
+                                    <li>Interview preparation</li>
+                                    <li>LinkedIn Learning courses</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(this)">
+                            <span>🖥️ Tech Help</span>
+                            <span class="accordion-icon">▼</span>
+                        </div>
+                        <div class="accordion-content">
+                            <div class="accordion-body">
+                                <p>Get help with technology including:</p>
+                                <ul style="margin-left: var(--space-6);">
+                                    <li>Basic computer skills</li>
+                                    <li>Using smartphones and tablets</li>
+                                    <li>Email and internet safety</li>
+                                    <li>Using library digital resources</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Find a Library -->
+                <h2 class="mb-6">Find a Library Near You</h2>
+
+                <div class="cards-grid">
+                    <a href="https://www.phoenixpubliclibrary.org/locations" target="_blank" rel="noopener"
+                        class="card">
+                        <div class="card-icon">📍</div>
+                        <h4>Phoenix Public Library</h4>
+                        <p>Find all Phoenix library locations, hours, and services.</p>
+                        <span class="card-link">Find a branch</span>
+                    </a>
+                    <a href="https://mcldaz.org" target="_blank" rel="noopener" class="card">
+                        <div class="card-icon">📍</div>
+                        <h4>Maricopa County Library</h4>
+                        <p>Libraries throughout Maricopa County.</p>
+                        <span class="card-link">Find a branch</span>
+                    </a>
+                    <a href="https://www.glendaleaz.com/live/city_services/library" target="_blank" rel="noopener"
+                        class="card">
+                        <div class="card-icon">📍</div>
+                        <h4>Glendale Public Library</h4>
+                        <p>Glendale library locations and programs.</p>
+                        <span class="card-link">Visit site</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h3>🏛️ Community Resource Hub</h3>
+                    <p>An NHS Individual Service Project providing free educational resources for the Arizona community.
+                    </p>
+                </div>
+                <div>
+                    <h4>Pages</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rights.html">Know Your Rights</a></li>
+                        <li><a href="resources.html">Resources</a></li>
+                        <li><a href="help.html">Get Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>Resources</h4>
+                    <ul class="footer-links">
+                        <li><a href="resources-legal.html">Legal Aid</a></li>
+                        <li><a href="resources-healthcare.html">Healthcare</a></li>
+                        <li><a href="resources-food.html">Food Assistance</a></li>
+                        <li><a href="resources-housing.html">Housing Help</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4>External Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://aclu.org/know-your-rights" target="_blank" rel="noopener">ACLU</a></li>
+                        <li><a href="https://211arizona.org" target="_blank" rel="noopener">211 Arizona</a></li>
+                        <li><a href="https://phoenixpubliclibrary.org" target="_blank" rel="noopener">Phoenix
+                                Library</a></li>
+                        <li><a href="https://azahcccs.gov" target="_blank" rel="noopener">AHCCCS</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2026 Community Resource Hub. An NHS Individual Service Project. Information is for educational
+                    purposes only.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('mobileMenu').classList.toggle('open');
+        }
+
+        function toggleAccordion(header) {
+            const item = header.parentElement;
+            item.classList.toggle('open');
+        }
+    </script>
+</body>
+
+</html>
